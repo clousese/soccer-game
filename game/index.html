@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunday League Showdown — Red Kites vs Blue Herons</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0c1f14; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         font-family: "Trebuchet MS", Verdana, sans-serif; color: #dfeee2; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #2f7d32;
+           border-radius: 6px; box-shadow: 0 8px 40px rgba(0,0,0,.55); cursor: crosshair; }
+  #foot { text-align: center; font-size: 13px; opacity: .75; padding: 8px 4px 0; line-height: 1.5; }
+  #foot b { color: #ffd75e; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="foot"><b>Sunday League Showdown</b> — Red Kites vs Blue Herons &nbsp;·&nbsp;
+    Move: WASD / Arrows &nbsp;·&nbsp; Sprint: Shift (uses stamina) &nbsp;·&nbsp; Pass: Space or click a team-mate &nbsp;·&nbsp;
+    Shoot: X or click towards goal &nbsp;·&nbsp; Tackle: Space when defending &nbsp;·&nbsp; Restart: R</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
